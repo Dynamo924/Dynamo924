@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello, I'm Dynamo924 🎲
 
-<!--
-**Dynamo924/Dynamo924** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who enjoys jazz and drums
 
-Here are some ideas to get you started:
+> Howdy — Security researcher · Go & Docker · learning Latvian & French · tea 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Python & pandas, TypeScript & Node.js, Python & Django, Rust & WebAssembly, Dart, Python & PyTorch, Rust & Linux
+
+### Currently
+
+- 🧪 Exploring CSS
+- 📚 Learning C++ and Lua
+
+### Interests
+
+- clean code
+- self-hosting
+
+### Who am I
+
+- 🎯 Interested in clean code and self-hosting
+- 📍 Based in Boulder USA
+- 🔭 Currently building a home lab setup
+- 🌱 Learning English and Korean
+
+### Away from the keyboard
+
+- Into kayaking
+- Usually outside when the weather cooperates
+
+_Always happy to talk shop._
